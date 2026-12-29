@@ -1,0 +1,28 @@
+Windows x64 runtime components
+
+Qt 5.15.2
+Copyright (C) The Qt Company Ltd. and other contributors.
+This application uses dynamically linked Qt libraries under the GNU Lesser
+General Public License, version 3. The Qt binaries and plugins were supplied
+by the Qt Project for the MinGW 8.1.0 64-bit kit and are unmodified.
+The Qt modules are Core, Gui, Widgets, Network and WebSockets. The plugins
+are qwindows, qwindowsvistastyle, qico and qgenericbearer.
+See LGPL-3.0.txt, GPL-3.0.txt and Qt-third-party.txt for the licenses
+and attributions. Compatible replacement Qt DLLs and plugins can be placed
+in their respective application directories. Reverse engineering for
+debugging modifications to these libraries is permitted.
+Source editions and SHA-256 checksums are listed in Package-sources.txt.
+
+Portions of this software are copyright (C) 2020 The FreeType Project
+(www.freetype.org). All rights reserved.
+
+GCC 14.2.0 and MinGW-w64
+The compiler support libraries libgcc_s_seh-1.dll and libstdc++-6.dll are
+from the Debian mingw-w64 GCC 14.2.0 POSIX runtime. See GPL-3.0.txt,
+GCC-runtime-exception-3.1.txt and GCC-14-Debian-copyright.txt.
+libwinpthread-1.dll is from MinGW-w64 12.0.0, provided by the Debian
+mingw-w64-x86-64-dev package. See MinGW-w64-copyright.txt.
+The three runtime DLL copies are stripped of unneeded symbols with
+x86_64-w64-mingw32-strip --strip-unneeded. The original package locations
+and SHA-256 checksums are listed in Package-sources.txt.
+The related source packages are listed in Toolchain-sources.txt.

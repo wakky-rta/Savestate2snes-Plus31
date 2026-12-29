@@ -4,7 +4,7 @@ SD2SNES+ 3.1 と QUsb2Snes を使い、スーパーファミコン実機の練�
 
 **Plus31 は、SD2SNES+ 3.1 標準の4つのステートセーブスロット（1〜4番）のうち、4番を固定で使います。** 新しい場面をセーブすると SD カードの4番を上書きするため、大切なデータは先にバックアップしてください。
 
-[操作ガイド](Plus31/PLUS31.md) · [ビルドと試験](Plus31/PUBLISH.md) · [変更履歴](CHANGELOG.md) · [English](#english)
+[Windows x64 試験版をダウンロード](https://github.com/wakky-rta/Savestate2snes-Plus31/releases/tag/v0.5.2) · [操作ガイド](Plus31/PLUS31.md) · [ビルドと試験](Plus31/PUBLISH.md) · [変更履歴](CHANGELOG.md) · [English](#english)
 
 ## 「直接操作」と「手動操作」の違い
 
@@ -97,7 +97,7 @@ ROM 一覧で対象の `.sfc` または `.smc` にカーソルを合わせ、**Y
 
 PadSelect v0.1.1 の `P2SLOT01` に対応します。2P 限定で番号を自動切替する場合は、保存・ロードと番号変更・復帰の両方を 2P にします。PC 側の選択は物理パッドの設定に影響しません。
 
-v0.5.2 は Linux 上で設定保存、GUI と模擬通信を試験し、Windows x64 向けにクロスビルドしました。Windows での起動と SFC 実機での動作はこの版では未確認です。
+v0.5.2 は Linux 上で設定保存、GUI と模擬通信を試験し、Windows x64 向けにクロスビルドしました。公開前に GitHub Actions の Windows 環境で起動、画面の応答、正常終了と設定の書き込みを自動検査します。この版の SFC 実機での動作は未確認です。
 
 ## 出典とライセンス
 
@@ -113,7 +113,7 @@ An unofficial Windows tool for managing practice points on a Super NES through S
 
 **SD2SNES+ 3.1 provides four built-in savestate slots, numbered 1–4. Both modes in Plus31 use slot 4 to exchange states between the PC and console.** This slot is fixed. Saving a new state on the console overwrites slot 4 on the SD card, so back up anything you want to keep first.
 
-[User guide](Plus31/PLUS31.md#english) · [Build and tests](Plus31/PUBLISH.md#english) · [Changelog](CHANGELOG.md#english)
+[Download the Windows x64 pre-release](https://github.com/wakky-rta/Savestate2snes-Plus31/releases/tag/v0.5.2) · [User guide](Plus31/PLUS31.md#english) · [Build and tests](Plus31/PUBLISH.md#english) · [Changelog](CHANGELOG.md#english)
 
 ### Direct control and manual mode
 
@@ -206,7 +206,7 @@ Use 設定… (settings) to the right of the USB2Snes tab to configure direct F9
 
 PadSelect v0.1.1 with `P2SLOT01` is supported. For automatic slot changes in 2P-only mode, choose 2P for both save/load and slot selection/return. The PC controls leave physical controller settings unchanged.
 
-Version 0.5.2 was tested on Linux for preferences, GUI behavior and simulated device communication, then cross-compiled for Windows x64. Windows execution and physical SNES testing are pending for this version.
+Version 0.5.2 was tested on Linux for preferences, GUI behavior and simulated device communication, then cross-compiled for Windows x64. Before publication, GitHub Actions checks startup, window responsiveness, clean exit and settings persistence on Windows. Testing this version on a physical SNES is pending.
 
 ### Attribution and license
 

@@ -69,7 +69,7 @@ python3 -B Plus31/plus31/cpu/assemble.py --check
 
 設定画面の試験だけを繰り返す場合は `python3 -B Plus31/tests/gui.py build-gui/gui-test options` を実行します。v0.5.1 の probe を別途ビルドしてある場合は、その実行ファイルのパスを `OLD_PROBE` に設定し、`python3 -B Plus31/tests/compat.py "$OLD_PROBE" build-probe/probe` で保存データの双方向の互換性を確認できます。
 
-v0.5.2 では設定保存、GUI、模擬通信、固定入力処理、v0.5.1 とのデータ互換性を確認しました。Windows x64 向けのクロスビルドは 2 回の出力が一致し、依存関係を静的に検査しました。Windows 上でのビルド・実行と、この版の SFC 実機での動作は未確認です。
+v0.5.2 では設定保存、GUI、模擬通信、固定入力処理、v0.5.1 とのデータ互換性を確認しました。Windows x64 向けのクロスビルドは 2 回の出力が一致し、依存関係を静的に検査しました。公開前に GitHub Actions で、配布用 ZIP を展開して Windows 上での起動、画面の応答、正常終了と Plus31.ini へのウィンドウ位置・サイズの保存を確認します。Windows でのネイティブビルドと、この版の SFC 実機での動作は未確認です。
 
 ## 配布前の確認
 
@@ -152,7 +152,7 @@ python3 -B Plus31/plus31/cpu/assemble.py --check
 
 To rerun only the settings dialog tests, use `python3 -B Plus31/tests/gui.py build-gui/gui-test options`. If you have separately built the v0.5.1 probe, set `OLD_PROBE` to its executable path and run `python3 -B Plus31/tests/compat.py "$OLD_PROBE" build-probe/probe` to check two-way save data compatibility.
 
-The v0.5.2 checks covered preference storage, GUI operations, simulated transfers, fixed input routines and data compatibility with v0.5.1. Two Windows x64 cross-builds produced identical output, and dependencies were inspected statically. Native Windows compilation, execution on Windows and testing this version on a physical SNES remain unverified.
+The v0.5.2 checks covered preference storage, GUI operations, simulated transfers, fixed input routines and data compatibility with v0.5.1. Two Windows x64 cross-builds produced identical output, and dependencies were inspected statically. Before publication, GitHub Actions extracts the Windows ZIP and tests startup, window responsiveness, clean shutdown and writing window geometry to Plus31.ini. Native Windows compilation and testing this version on a physical SNES remain unverified.
 
 ### Before distribution
 

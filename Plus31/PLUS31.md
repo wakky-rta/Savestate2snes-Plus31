@@ -78,7 +78,7 @@ Super FX は手動操作専用です。SA-1 などの特殊コアへの直接操
 
 ## 検証範囲と出典
 
-v0.5.2 は Linux 上の Qt で設定、模擬機器との通信と v0.5.1 との保存互換性を試験しました。Windows x64 版はビルドの再現性と依存関係を静的に検査しました。Windows での起動と実機での操作は未確認です。1P マウス・2P 未接続で F7、F9、F5 と番号復帰を実機確認した組み合わせは v0.5.1 と PadSelect v0.1.1 です。
+v0.5.2 は Linux 上の Qt で設定、模擬機器との通信と v0.5.1 との保存互換性を試験しました。Windows x64 版はビルドの再現性と依存関係を静的に検査しました。公開前に GitHub Actions で Windows 上の起動と終了を検査します。v0.5.2 での実機操作は未確認です。1P マウス・2P 未接続で F7、F9、F5 と番号復帰を実機確認した組み合わせは v0.5.1 と PadSelect v0.1.1 です。
 
 Savestate2snes v0.9.1 を基にした非公式版。Copyright (C) 2017 Sylvain "Skarsnik" Colinet。2026年12月30日 SD2SNES+ 3.1 向け改変。[GPL-3.0-or-later](../License-GPL3.txt)。無保証。
 
@@ -166,6 +166,6 @@ Super FX requires manual mode. Direct control does not support special cores suc
 
 ## Test coverage and credits
 
-v0.5.2 was tested with Qt on Linux for preferences, simulated device communication and storage compatibility with v0.5.1. Windows x64 checks covered reproducible builds and static dependency analysis. Windows execution and console testing are pending. The hardware test of F7, F9, F5 and slot restoration with a 1P mouse and no 2P controller used v0.5.1 with PadSelect v0.1.1.
+v0.5.2 was tested with Qt on Linux for preferences, simulated device communication and storage compatibility with v0.5.1. Windows x64 checks covered reproducible builds and static dependency analysis. GitHub Actions checks Windows startup and shutdown before publication. Console testing is pending for v0.5.2. The hardware test of F7, F9, F5 and slot restoration with a 1P mouse and no 2P controller used v0.5.1 with PadSelect v0.1.1.
 
 Unofficial derivative of Savestate2snes v0.9.1. Copyright (C) 2017 Sylvain "Skarsnik" Colinet. Modified 2026-12-30 for SD2SNES+ 3.1. [GPL-3.0-or-later](../License-GPL3.txt). No warranty.

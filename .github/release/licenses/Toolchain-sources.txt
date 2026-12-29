@@ -1,0 +1,9 @@
+https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.debian.tar.xz SHA256 31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781
+https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.dsc SHA256 7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847
+https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14_14.2.0.orig.tar.gz SHA256 e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29
+https://deb.debian.org/debian/pool/main/g/gcc-mingw-w64/gcc-mingw-w64_27.dsc SHA256 492f2ba821e43a3d40817841bd32caa5d49673fe66921bf5ba9c8b81c391dfea
+https://deb.debian.org/debian/pool/main/g/gcc-mingw-w64/gcc-mingw-w64_27.tar.xz SHA256 c1bf57cbe5f952ee5a7fa8b3e91dd031474e5ce61f468628f48b00e5bcbe8e30
+https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_12.0.0-5.debian.tar.xz SHA256 27513ca9c5730bc58eadda089022979b40fa1a5c05893ca3e339345d8c832dba
+https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_12.0.0-5.dsc SHA256 534adcd192d222180ebdda13c8efa9270dcc94a560739944e8d91ea8b3f85ea1
+https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_12.0.0.orig.tar.bz2 SHA256 cc41898aac4b6e8dd5cffd7331b9d9515b912df4420a3a612b5ea2955bbeed2f
+https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_12.0.0.orig.tar.bz2.asc SHA256 f9b696450b5ed2ad5bd840903c724f935bcd88b61a8838c9e33f09ae00e2e4b7
