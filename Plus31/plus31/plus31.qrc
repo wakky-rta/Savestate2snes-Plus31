@@ -1,0 +1,9 @@
+<RCC>
+    <!-- 2026-12-28. Savestate2snes v0.9.1 application and connection icons. -->
+    <qresource prefix="/">
+        <file alias="icon64x64.png">../../icon64x64.png</file>
+        <file alias="status button green.png">../../status button green.png</file>
+        <file alias="status button yellow.png">../../status button yellow.png</file>
+        <file alias="status button red.png">../../status button red.png</file>
+    </qresource>
+</RCC>
