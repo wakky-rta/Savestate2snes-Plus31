@@ -105,6 +105,11 @@ v0.5.2 では Linux 上の Qt で設定保存、GUI と模擬通信を試験し�
 
 [Savestate2snes v0.9.1](https://github.com/Skarsnik/Savestate2snes/tree/2df18bff2ee82d9a7a86edcb64eaa4350e6bce35) をベースに、SD2SNES+ 3.1 向けの操作、通信、設定を追加しました。2026年12月30日改変。原作は Copyright (C) 2017 Sylvain "Skarsnik" Colinet。アプリは [GPL-3.0-or-later](License-GPL3.txt) で提供し、無保証です。[QtMain の表示](Plus31/plus31/QtMain-notice.txt) も参照してください。
 
+## 免責事項
+
+- 本プロジェクトの成果物は現状のまま提供されます。ご自身の責任でご利用ください。利用により生じたいかなる損害や不利益についても、法令で認められる範囲で、作者は一切の責任を負わず、補償も行いません。
+- 十分なテストを行っていないため、不具合が残っている可能性があります。不具合をご報告いただいても、返信・調査・修正などの対応ができない場合があります。
+
 ---
 
 # English
@@ -213,3 +218,8 @@ Firmware 3.1 provides a [hook for external RetroAchievements clients](https://gi
 Version 0.5.2 was tested on Linux with Qt for settings persistence, GUI behavior and simulated communication. [GitHub Actions](https://github.com/wakky-rta/Savestate2snes-Plus31/actions/runs/52595701260) built the Windows x64 release and verified startup, window responsiveness, clean shutdown and saving window position and size on Windows. The [physical console test](Plus31/PLUS31.md#test-coverage-and-credits) covered F7, F9, F5 and slot restoration using v0.5.1 with PadSelect v0.1.1, a 1P mouse and no 2P controller.
 
 Based on [Savestate2snes v0.9.1](https://github.com/Skarsnik/Savestate2snes/tree/2df18bff2ee82d9a7a86edcb64eaa4350e6bce35). Modified 2026-12-30 to add controls, communication and preferences for SD2SNES+ 3.1. Original work Copyright (C) 2017 Sylvain "Skarsnik" Colinet. The application is provided under [GPL-3.0-or-later](License-GPL3.txt) without warranty. See also the [QtMain notice](Plus31/plus31/QtMain-notice.txt).
+
+## Disclaimer
+
+- This project is provided “as is”. Use it at your own risk. To the extent permitted by applicable law, the author accepts no liability and provides no compensation for any damage, loss or other adverse consequences arising from its use.
+- Testing has been limited, and bugs may remain. The author may be unable to respond to bug reports, investigate issues or provide fixes.
